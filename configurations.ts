@@ -1,4 +1,3 @@
-
 export type SiteConfiguration = {
   brandName: string;
   location: string;
@@ -14,17 +13,17 @@ export type SiteConfiguration = {
 };
 
 export const configurations: SiteConfiguration = {
-  brandName: "Assad Aesthetics",
-  location: "B3 111, behind Federal Science College Boys Campus, Block 4 Phase B Wapda Town, Gujranwala, 52250, Pakistan",
+  brandName: "Asthetics",
+  location: "Hospital Road, Highway Officers Colony, Civil Lines",
   city: "Gujranwala",
   region: "Punjab",
   country: "Pakistan",
   countryCode: "PK",
-  phone: "+92 320 6939134",
-  whatsapp: "+92 320 6939134",
-  instagram: "",
+  phone: "+92 321 4089006",
+  whatsapp: "+92 321 4089006",
+  instagram: "https://www.instagram.com/dermotique_skin_laser_centre/",
   facebook: "",
-  baseUrl: "https://assad-aesthetics-grw.vercel.app",
+  baseUrl: "https://dermotique.vercel.app",
 };
 
 const digitsOnly = (value: string) => value.replace(/\D/g, "");
